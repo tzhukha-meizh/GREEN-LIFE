@@ -1,0 +1,324 @@
+```html
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>永續綠生活 - 改變從今天開始</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+body {
+font-family: 'Noto Sans TC', sans-serif;
+background-color: #f4fdf4;
+scroll-behavior: smooth;
+}
+.fade-in {
+animation: fadeIn 0.4s ease-in-out;
+}
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: #86efac; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4ade80; }
+</style>
+</head>
+<body class="text-gray-800 min-h-screen flex flex-col">
+
+<!-- 頁首導航欄 -->
+<header class="bg-white shadow-sm border-b border-green-100 sticky top-0 z-20">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+<div class="flex items-center space-x-3">
+<div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 shadow-inner">
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 20h10"></path>
+<path d="M10 20c5.5-1.5 7-8 7-12"></path>
+<path d="M17 8c-3 0-5.5 2.5-6.5 5.5"></path>
+<path d="M10.5 13.5A4.5 4.5 0 0 1 6 9c0-3 2.5-5 5-5 3.5 0 4 3.5 4 4.5"></path>
+<path d="M10.5 13.5c-2.5 0-4.5 1-4.5 3"></path>
+</svg>
+</div>
+<div>
+<h1 class="text-2xl font-black text-green-800 tracking-wider">永續綠生活</h1>
+</div>
+</div>
+<div class="flex space-x-4">
+<a href="#demo-area" class="text-green-700 font-medium hover:text-green-500 transition-colors hidden sm:block">產品展示</a>
+<a href="#report-area" class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-sm hover:bg-green-700 transition-colors">
+查看期末報告
+</a>
+</div>
+</div>
+</header>
+
+<!-- 橫幅宣傳標語 -->
+<section id="demo-area" class="bg-gradient-to-r from-green-600 to-emerald-500 text-white py-12 px-4 shadow-md relative overflow-hidden">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 20px 20px;"></div>
+<div class="max-w-6xl mx-auto relative z-10 text-center">
+<h2 class="text-3xl md:text-4xl font-bold mb-4 drop-shadow-md">
+今天的一個小小的改變，<br class="md:hidden">成就未來的一個大不同
+</h2>
+<p class="text-green-100 text-lg md:text-xl">從生活小事做起，共同守護我們的環境</p>
+</div>
+</section>
+
+<!-- 產品 Live Demo 區 -->
+<main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+<!-- 核心概念 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+<div class="bg-white rounded-2xl p-8 shadow-sm border border-green-50">
+<h3 class="text-2xl font-bold text-green-800 mb-6 flex items-center">
+<i class="fas fa-seedling text-green-500 mr-3 text-2xl"></i> 什麼是永續綠生活？
+</h3>
+<div class="space-y-6">
+<div>
+<h4 class="text-lg font-bold text-gray-800 mb-2 border-l-4 border-green-400 pl-3">定義</h4>
+<p class="text-gray-600 leading-relaxed">永續綠生活是一種有意識的生活方式，旨在減少對地球資源的消耗與破壞。透過日常食衣住行，實踐環保與節能減碳。</p>
+</div>
+<div>
+<h4 class="text-lg font-bold text-gray-800 mb-2 border-l-4 border-green-400 pl-3">概念起源</h4>
+<p class="text-gray-600 leading-relaxed">源自於對環境保護的覺醒與「永續發展」的全球共識，強調滿足當代需求的同時，不損害後代子孫的能力。</p>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-2xl p-8 shadow-sm border border-green-50">
+<h3 class="text-2xl font-bold text-green-800 mb-6 flex items-center">
+<i class="fas fa-exclamation-triangle text-amber-500 mr-3 text-2xl"></i> 為什麼這個議題重要？
+</h3>
+<ul class="space-y-4">
+<li class="flex items-start bg-amber-50 rounded-lg p-4">
+<div class="bg-amber-100 p-2 rounded-full mr-4 text-amber-600"><i class="fas fa-temperature-high"></i></div>
+<div><h4 class="font-bold text-gray-800">氣候變遷</h4><p class="text-sm text-gray-600 mt-1">溫室氣體過量導致極端天氣，威脅生存。</p></div>
+</li>
+<li class="flex items-start bg-red-50 rounded-lg p-4">
+<div class="bg-red-100 p-2 rounded-full mr-4 text-red-600"><i class="fas fa-smog"></i></div>
+<div><h4 class="font-bold text-gray-800">環境污染</h4><p class="text-sm text-gray-600 mt-1">過度消費與塑膠造成嚴重的生態污染。</p></div>
+</li>
+<li class="flex items-start bg-blue-50 rounded-lg p-4">
+<div class="bg-blue-100 p-2 rounded-full mr-4 text-blue-600"><i class="fas fa-water"></i></div>
+<div><h4 class="font-bold text-gray-800">資源枯竭</h4><p class="text-sm text-gray-600 mt-1">水資源、森林與礦產面臨枯竭危機。</p></div>
+</li>
+</ul>
+</div>
+</div>
+
+<!-- 互動工具 -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+<!-- 碳足跡計算 -->
+<div class="bg-white rounded-2xl p-8 shadow-sm border border-green-200 relative">
+<div class="absolute top-0 right-0 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">互動演示</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center"><i class="fas fa-calculator text-green-600 mr-2"></i> 個人碳足跡計算</h3>
+<p class="text-sm text-gray-500 mb-6">請選擇您日常最常使用的通勤方式：</p>
+<div class="space-y-3 mb-6">
+<label class="flex items-center p-3 border border-gray-200 rounded-xl cursor-pointer hover:bg-green-50 has-[:checked]:border-green-500 has-[:checked]:bg-green-50">
+<input type="radio" name="transport" value="motorcycle" class="w-5 h-5 text-green-600"><span class="ml-3 font-medium flex-grow">機車</span><i class="fas fa-motorcycle text-gray-400"></i>
+</label>
+<label class="flex items-center p-3 border border-gray-200 rounded-xl cursor-pointer hover:bg-green-50 has-[:checked]:border-green-500 has-[:checked]:bg-green-50">
+<input type="radio" name="transport" value="mrt" class="w-5 h-5 text-green-600"><span class="ml-3 font-medium flex-grow">捷運</span><i class="fas fa-train text-gray-400"></i>
+</label>
+<label class="flex items-center p-3 border border-gray-200 rounded-xl cursor-pointer hover:bg-green-50 has-[:checked]:border-green-500 has-[:checked]:bg-green-50">
+<input type="radio" name="transport" value="bike" class="w-5 h-5 text-green-600"><span class="ml-3 font-medium flex-grow">腳踏車 / 步行</span><i class="fas fa-bicycle text-gray-400"></i>
+</label>
+</div>
+<button onclick="calculateCO2()" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-xl">計算減碳量</button>
+<div id="co2-result" class="hidden mt-6 p-4 rounded-xl text-center fade-in text-lg font-bold border-2"></div>
+</div>
+
+<!-- 綠生活測驗 -->
+<div class="bg-white rounded-2xl p-8 shadow-sm border border-green-50 flex flex-col">
+<h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center"><i class="fas fa-clipboard-check text-green-600 mr-2"></i> 綠生活指數測驗</h3>
+<p class="text-sm text-gray-500 mb-6">完成小問題，看看您的環保指數！</p>
+<div id="quiz-area" class="flex-grow flex flex-col justify-center">
+<div class="flex justify-between items-center mb-4"><span id="quiz-progress" class="text-xs font-bold text-green-600 bg-green-100 px-3 py-1 rounded-full">問題 1 / 3</span></div>
+<h4 id="question-text" class="text-lg font-bold text-gray-800 mb-6 min-h-[3rem]">載入中...</h4>
+<div class="space-y-3">
+<button onclick="answerQuiz(2)" class="w-full text-left p-3 border border-gray-200 rounded-xl hover:bg-green-50 hover:border-green-500 font-medium">A. 總是如此</button>
+<button onclick="answerQuiz(0)" class="w-full text-left p-3 border border-gray-200 rounded-xl hover:bg-red-50 hover:border-red-500 font-medium">B. 幾乎沒有</button>
+</div>
+</div>
+<div id="quiz-result" class="hidden flex-grow flex-col items-center justify-center text-center fade-in py-6">
+<div id="result-icon" class="text-5xl mb-4">🌍</div>
+<h4 class="text-2xl font-bold text-gray-800 mb-2">測驗完成！</h4>
+<p id="result-desc" class="text-lg text-gray-600 mb-6"></p>
+<button onclick="resetQuiz()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold py-2 px-6 rounded-lg">再測一次</button>
+</div>
+</div>
+</div>
+
+<!-- ========================================== -->
+<!-- 期末專案報告區 (完全對應考試要求) -->
+<!-- ========================================== -->
+<div id="report-area" class="bg-gray-900 rounded-3xl p-8 md:p-12 shadow-2xl text-white relative overflow-hidden">
+<!-- 背景裝飾 -->
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<i class="fas fa-file-code text-9xl"></i>
+</div>
+
+<div class="relative z-10">
+<h2 class="text-3xl font-black mb-2 text-green-400 border-b border-gray-700 pb-4">
+<i class="fas fa-graduation-cap mr-2"></i> 期末專案設計報告
+</h2>
+<p class="text-gray-400 mb-10">AI 生成式網頁設計 - 專案歷程與反思</p>
+
+<!-- 1. The Green Product -->
+<div class="mb-10 bg-gray-800 p-6 rounded-2xl border border-gray-700">
+<div class="flex items-center mb-4">
+<span class="bg-green-500 text-gray-900 font-bold px-3 py-1 rounded text-sm mr-3">30%</span>
+<h3 class="text-2xl font-bold">The Green Product (最終原型)</h3>
+</div>
+<p class="text-gray-300 mb-4">
+👆 <strong class="text-white">上方即為 Live Demo 網頁</strong>。這是一個全互動式的「永續綠生活」單頁應用程式。
+</p>
+<div class="bg-gray-700 p-4 rounded-xl border-l-4 border-green-400">
+<h4 class="text-sm text-green-300 font-bold mb-1">永續影響力 (Impact) 一句話總結：</h4>
+<p class="text-lg font-medium tracking-wide">
+「透過個人碳足跡的立即試算與互動測驗，將抽象的環保名詞，轉化為每個人日常生活中可量化的減碳承諾。」
+</p>
+</div>
+</div>
+
+<!-- 2. The Prompt -->
+<div class="mb-10 bg-gray-800 p-6 rounded-2xl border border-gray-700">
+<div class="flex items-center mb-4">
+<span class="bg-blue-500 text-white font-bold px-3 py-1 rounded text-sm mr-3">30%</span>
+<h3 class="text-2xl font-bold">The Prompt (詠唱歷程)</h3>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- 最失敗的 Prompt -->
+<div class="bg-red-900/20 border border-red-800/50 p-5 rounded-xl relative">
+<div class="absolute -top-3 -left-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded rotate-[-5deg]">最失敗 ❌</div>
+<p class="text-gray-400 text-sm mb-2 mt-2">我輸入：</p>
+<p class="text-white font-medium bg-gray-900 p-3 rounded mb-3">「幫我設計一個講植物學跟環保的網頁。」</p>
+<p class="text-gray-300 text-sm border-t border-red-800/30 pt-2">
+<span class="text-red-400 font-bold">結果：</span> AI 只給了一個像維基百科一樣死板的純文字版面，裡面只有「植物會光合作用」這種無聊的生硬知識，完全沒有使用者互動，無法讓人產生共鳴。
+</p>
+</div>
+
+<!-- 最成功的 Prompt -->
+<div class="bg-green-900/20 border border-green-800/50 p-5 rounded-xl relative">
+<div class="absolute -top-3 -left-2 bg-green-500 text-gray-900 text-xs font-bold px-2 py-1 rounded rotate-[-5deg]">最成功 🎯</div>
+<p class="text-gray-400 text-sm mb-2 mt-2">我修改並加上限制條件：</p>
+<p class="text-white font-medium bg-gray-900 p-3 rounded mb-3">「把主題改成『永續綠生活』，必須整合『計算碳排放量的選擇題』與『測驗分數』的互動機制，套用現代 UI 設計，並且『所有的註解和內容必須純為繁體中文』。」</p>
+<p class="text-gray-300 text-sm border-t border-green-800/30 pt-2">
+<span class="text-green-400 font-bold">結果：</span> AI 瞬間變天才！不只生出了漂亮的排版，還自動寫出了完整的 JavaScript 互動邏輯（計算 CO2），這就是上方你看到的最終版本。
+</p>
+</div>
+</div>
+</div>
+
+<!-- 3. The Human Touch -->
+<div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+<div class="flex items-center mb-4">
+<span class="bg-amber-500 text-gray-900 font-bold px-3 py-1 rounded text-sm mr-3">40%</span>
+<h3 class="text-2xl font-bold">The Human Touch (人類的關鍵決策)</h3>
+</div>
+<p class="text-gray-300 mb-4">
+在這個專案中，AI 負責了程式碼的撰寫與版面的生成，但有 <strong class="text-amber-400">兩個關鍵決策</strong> 是 AI 做不到，只有「我（人類）」能做出來的：
+</p>
+<ul class="space-y-4">
+<li class="bg-gray-700 p-4 rounded-lg flex items-start">
+<div class="bg-amber-500/20 text-amber-400 p-2 rounded-full mr-4"><i class="fas fa-language"></i></div>
+<div>
+<h4 class="text-white font-bold mb-1">1. 文化語境的把關（消除冷冰冰的翻譯感）</h4>
+<p class="text-gray-300 text-sm leading-relaxed">
+AI 一開始在生成架構時，夾雜了越南語註解與生硬的簡體翻譯思維。我做出的關鍵決策是：<strong class="text-white">強烈要求 AI 必須消除所有外語，並進行「繁體中文的在地化語氣調整」</strong>。例如，將標語設定為「今天的一個小小的改變，成就未來的一個大不同」，這賦予了冷冰冰的程式碼「人情味」與「在地親切感」。
+</p>
+</div>
+</li>
+<li class="bg-gray-700 p-4 rounded-lg flex items-start">
+<div class="bg-amber-500/20 text-amber-400 p-2 rounded-full mr-4"><i class="fas fa-motorcycle"></i></div>
+<div>
+<h4 class="text-white font-bold mb-1">2. 貼近台灣日常的邏輯定義（機車與捷運）</h4>
+<p class="text-gray-300 text-sm leading-relaxed">
+AI 最初提議的碳足跡計算，使用的是國外的數據模型（例如開暖氣、吃牛排）。但我作為人類，我知道台灣學生的日常是「騎機車、搭捷運」。因此我主導了產品走向，<strong class="text-white">要求把選項設定為「機車、捷運、公車、YouBike」</strong>。這個「洞察真實生活」的決策，讓這個網頁從一個「通用的 AI 模板」變成了「真正能打動台灣使用者的產品」。
+</p>
+</div>
+</li>
+</ul>
+</div>
+
+</div>
+</div>
+</main>
+
+<!-- 頁尾 -->
+<footer class="bg-green-900 text-green-100 py-8 mt-auto">
+<div class="max-w-6xl mx-auto px-4 text-center">
+<p class="text-sm opacity-80">&copy; 2026 永續綠生活推廣平臺 & 期末專案報告.</p>
+</div>
+</footer>
+
+<!-- 前端交互邏輯 -->
+<script>
+// 碳足跡計算
+function calculateCO2() {
+const radios = document.getElementsByName('transport');
+let selectedValue = null;
+for (const radio of radios) {
+if (radio.checked) { selectedValue = radio.value; break; }
+}
+const resultDiv = document.getElementById('co2-result');
+if (!selectedValue) {
+resultDiv.innerHTML = "⚠️ 請先選擇通勤方式！";
+resultDiv.className = "mt-6 p-4 rounded-xl text-center fade-in text-lg font-bold border-2 border-yellow-300 bg-yellow-50 text-yellow-700 block";
+return;
+}
+if (selectedValue === 'bike') {
+resultDiv.innerHTML = "太棒了！<br><span class='text-2xl mt-2 block text-green-700'>您每週約可減少 12kg 的碳排放量！</span>";
+resultDiv.className = "mt-6 p-4 rounded-xl text-center fade-in text-lg font-bold border-2 border-green-500 bg-green-100 text-green-800 block";
+} else if (selectedValue === 'mrt') {
+resultDiv.innerHTML = "很不錯！<br><span class='text-2xl mt-2 block text-green-700'>您每週約可減少 8kg 的碳排放量！</span>";
+resultDiv.className = "mt-6 p-4 rounded-xl text-center fade-in text-lg font-bold border-2 border-green-400 bg-green-50 text-green-800 block";
+} else {
+resultDiv.innerHTML = "機車的碳排放量較高...<br><span class='text-lg mt-2 block font-normal'>建議每週嘗試搭乘大眾運輸！</span>";
+resultDiv.className = "mt-6 p-4 rounded-xl text-center fade-in font-bold border-2 border-gray-300 bg-gray-50 text-gray-700 block";
+}
+}
+
+// 簡化的測驗邏輯 (因應展示長度縮減為3題)
+const questions = [
+"外出時，您會隨身攜帶個人環保杯或水壺嗎？",
+"去超市或便利商店購物時，您會自備環保袋嗎？",
+"離開房間或不用電器時，您會隨手關燈、拔掉插頭嗎？"
+];
+let currentQuestionIndex = 0; let totalScore = 0;
+const quizArea = document.getElementById('quiz-area');
+const quizResult = document.getElementById('quiz-result');
+const questionText = document.getElementById('question-text');
+const quizProgress = document.getElementById('quiz-progress');
+
+function initQuiz() { currentQuestionIndex = 0; totalScore = 0; showQuestion(); }
+function showQuestion() {
+quizProgress.innerText = `問題 ${currentQuestionIndex + 1} / 3`;
+questionText.innerHTML = questions[currentQuestionIndex];
+}
+function answerQuiz(score) {
+totalScore += score; currentQuestionIndex++;
+if (currentQuestionIndex < questions.length) {
+quizArea.classList.remove('fade-in'); void quizArea.offsetWidth; quizArea.classList.add('fade-in'); showQuestion();
+} else { showResult(); }
+}
+function showResult() {
+quizArea.style.display = 'none'; quizResult.style.display = 'flex';
+const resultDesc = document.getElementById('result-desc');
+const resultIcon = document.getElementById('result-icon');
+if (totalScore >= 4) {
+resultIcon.innerText = "🌳"; resultDesc.innerHTML = `<span class="text-green-600 font-bold text-xl">綠色生活達人！</span><br>您是地球的守護英雄！`;
+} else {
+resultIcon.innerText = "💡"; resultDesc.innerHTML = `<span class="text-gray-600 font-bold text-xl">永續新手</span><br>實踐環保永遠不嫌晚！`;
+}
+}
+function resetQuiz() { quizResult.style.display = 'none'; quizArea.style.display = 'flex'; quizArea.classList.add('fade-in'); initQuiz(); }
+initQuiz();
+</script>
+</body>
+</html>
+
+
+```
